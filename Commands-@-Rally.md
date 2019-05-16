@@ -1,4 +1,4 @@
-The following features are available for Rally:
+The following features are available for Rally
 
 ## Lookups
 Mention any of the following rally items by ID in any channel where Jarvis is present, and receive an automatic snapshot of the item.
